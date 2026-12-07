@@ -4,9 +4,9 @@ An MIT-licensed wellness workspace for Fitness, Nutrition, Sleep, Skincare, and 
 
 ## Product showcase
 
-[![KAI trailer preview: pick a focus, review a workout, and choose a next step](https://kai-studios-showcase.opkeshav1310.workers.dev/watch/companion/readme-preview.gif)](https://kai-studios-showcase.opkeshav1310.workers.dev/watch/companion/)
+[![KAI showcase preview: a sleep question in the workspace, from typing to reply](https://kai-studios-showcase.opkeshav1310.workers.dev/watch/next-move/readme-preview.gif)](https://kai-studios-showcase.opkeshav1310.workers.dev/watch/next-move/)
 
-**[Watch the full 53-second KAI trailer with sound](https://kai-studios-showcase.opkeshav1310.workers.dev/watch/companion/)**
+**[Watch Make the Next Move — the new 33-second product showcase](https://kai-studios-showcase.opkeshav1310.workers.dev/watch/next-move/)** · [Watch the original 53-second trailer](https://kai-studios-showcase.opkeshav1310.workers.dev/watch/companion/)
 
 ## Try the hosted demo
 
